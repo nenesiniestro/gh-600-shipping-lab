@@ -1,2 +1,2 @@
 def qualifies(amount):
-    return amount > 50
+    return amount >= 50
